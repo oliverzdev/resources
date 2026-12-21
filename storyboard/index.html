@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Four shots, 15 seconds · Oliver Zhang</title>
+<link rel="stylesheet" href="../studio.css">
+</head>
+<body style="--accent:#c8b9fe">
+<main>
+  <div class="stage">
+    <canvas id="frame" width="1080" height="1920" aria-label="Four shots, 15 seconds preview"></canvas>
+    <div class="playback">
+      <button class="primary" id="play">Play</button>
+      <input type="range" id="time" min="0" step="0.01" value="0" aria-label="Time in seconds">
+      <output id="clock" for="time"></output>
+    </div>
+  </div>
+  <section>
+    <small>OLIVER ZHANG &nbsp; / &nbsp; PROJECT 01</small>
+    <h1>Four shots, 15 seconds</h1>
+    <p>Play the cut with the captions off. Can you tell what holds the zipper shut? Pick a shot to rewrite its caption.</p>
+    <div class="row" id="cuts"></div>
+    <label for="caption" id="shot"></label>
+    <input id="caption" type="text" maxlength="70">
+    <label><input id="muted" type="checkbox"> Hide captions for a visual test</label>
+    <p id="hint"></p>
+    <div class="row exports">
+      <button id="export" class="primary">Export subtitles (.srt)</button>
+      <button id="png">Save frame PNG</button>
+    </div>
+    <p id="feedback" role="status"></p>
+  </section>
+</main>
+<script src="../studio.js"></script>
+<script src="project.js"></script>
+</body>
+</html>

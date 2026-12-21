@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Direct the signal · Oliver Zhang</title>
+<link rel="stylesheet" href="../studio.css">
+</head>
+<body style="--accent:#ffb88f">
+<main>
+  <div class="stage">
+    <canvas id="frame" width="1080" height="1920" aria-label="Direct the signal preview"></canvas>
+    <div class="playback">
+      <button class="primary" id="play">Play</button>
+      <input type="range" id="time" min="0" step="0.01" value="3" aria-label="Time in seconds">
+      <output id="clock" for="time"></output>
+    </div>
+  </div>
+  <section>
+    <small>OLIVER ZHANG &nbsp; / &nbsp; PROJECT 02</small>
+    <h1>Direct the signal</h1>
+    <p>Check the arc at three moments. Try a reversed take, then fix the source before exporting your prompt.</p>
+    <div class="row" id="checks">
+      <button>0 s</button><button>3 s</button><button>6 s</button>
+    </div>
+    <label><input type="checkbox" id="reverse"> Show the wrong direction</label>
+    <label for="arrival">Phone lights at <output id="seconds" for="arrival"></output></label>
+    <input id="arrival" type="range" min="3" max="6" step="0.5" value="6">
+    <p id="verdict"></p>
+    <div class="row exports">
+      <button id="export" class="primary">Save prompt + checks</button>
+      <button id="png">Save frame PNG</button>
+    </div>
+    <p id="feedback" role="status"></p>
+  </section>
+</main>
+<script src="../studio.js"></script>
+<script src="project.js"></script>
+</body>
+</html>

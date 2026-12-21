@@ -1,0 +1,28 @@
+* { box-sizing: border-box }
+body { margin:0; color:#161714; background:#faf9f5; font:16px/1.5 system-ui,sans-serif }
+main { max-width:940px; margin:auto; padding:24px; display:grid; grid-template-columns: minmax(0, 340px) minmax(0,1fr); gap:32px; align-items:center }
+.stage { min-width:0 }
+canvas { display:block; width:100%; max-width:360px; height:auto; border-radius:16px; margin:auto }
+h1 { font-size:clamp(30px,4vw,44px); letter-spacing:-.055em; line-height:1.06; margin:12px 0 18px }
+small,output { font:600 12px/1.5 ui-monospace,monospace; letter-spacing:.04em }
+p { margin: 12px 0 20px; color:#51524d }
+label { display:block; font-size:14px; font-weight:600; margin:14px 0 5px }
+input[type=range] { min-width:0; width:100%; accent-color:#161714; height:28px; margin:0 }
+input[type=text] { width:100%; border:1px solid #bdbeb5; border-radius:9px; padding:10px; font:inherit }
+button { border-radius:24px; padding:10px 15px; font:600 14px/1.4 system-ui; background:transparent; border:1px solid #bdbeb5; color:inherit; cursor:pointer }
+button[aria-pressed=true],button:hover { background:var(--accent); border-color:#161714 }
+button.primary { background:#161714; color:#fff; border-color:#161714 }
+button.primary:hover { color:#d7ff3a }
+.row, .playback { display:flex; gap:8px; flex-wrap:wrap; align-items:center }
+.playback { flex-wrap:nowrap; margin-top:14px }
+.playback button { min-width:78px }
+.playback output { white-space:nowrap; min-width:5ch }
+.exports { margin-top:22px; border-top:1px solid #d8d8d1; padding-top:20px }
+#feedback { min-height:1.6em; font-size:13px; margin:8px 0 0 }
+@media(max-width:670px) {
+  main { display:block; padding:16px; max-width:490px }
+  canvas { width: min(56vw, 205px) }
+  .playback { margin:8px 0 18px }
+  button { font-size:13px; padding:9px 12px }
+}
+button:disabled { opacity:.45; cursor:not-allowed }
