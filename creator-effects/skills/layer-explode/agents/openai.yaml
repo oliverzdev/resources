@@ -1,0 +1,4 @@
+interface:
+  display_name: "Layer Explode"
+  short_description: "Pull a shot apart into three layers"
+  default_prompt: "Use $layer-explode on the selected clip. Pull a shot apart into three layers. Show a short preview and keep my original intact."

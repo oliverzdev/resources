@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post Wall"
+  short_description: "Build a wall of posts from one take"
+  default_prompt: "Use $post-wall on the selected clip. Build a wall of posts from one take. Show a short preview and keep my original intact."

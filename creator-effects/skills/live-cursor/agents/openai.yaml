@@ -1,0 +1,4 @@
+interface:
+  display_name: "Live Cursor"
+  short_description: "Drag a person across the screen with a cursor"
+  default_prompt: "Use $live-cursor on the selected clip. Drag a person across the screen with a cursor. Show a short preview and keep my original intact."

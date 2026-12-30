@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Body"
+  short_description: "Turn a moving portrait into ASCII art"
+  default_prompt: "Use $code-body on the selected clip. Turn a moving portrait into ASCII art. Show a short preview and keep my original intact."

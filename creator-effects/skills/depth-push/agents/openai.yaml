@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dolly Zoom"
+  short_description: "Fake a dolly zoom with a locked camera"
+  default_prompt: "Use $depth-push on the selected clip. Fake a dolly zoom with a locked camera. Show a short preview and keep my original intact."

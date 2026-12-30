@@ -1,0 +1,4 @@
+interface:
+  display_name: "Letter Dive"
+  short_description: "Zoom through a letter into live footage"
+  default_prompt: "Use $letter-dive on the selected clip. Zoom through a letter into live footage. Show a short preview and keep my original intact."

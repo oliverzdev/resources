@@ -1,0 +1,4 @@
+interface:
+  display_name: "Press Cover"
+  short_description: "Turn a portrait into a magazine cover"
+  default_prompt: "Use $press-cover on the selected clip. Turn a portrait into a magazine cover. Show a short preview and keep my original intact."

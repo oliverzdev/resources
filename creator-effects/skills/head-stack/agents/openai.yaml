@@ -1,0 +1,4 @@
+interface:
+  display_name: "Head Stack"
+  short_description: "Stack a list above a talking head"
+  default_prompt: "Use $head-stack on the selected clip. Stack a list above a talking head. Show a short preview and keep my original intact."

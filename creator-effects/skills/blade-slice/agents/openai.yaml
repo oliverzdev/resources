@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blade Slice"
+  short_description: "Cut a portrait into sliding diagonal strips"
+  default_prompt: "Use $blade-slice on the selected clip. Cut a portrait into sliding diagonal strips. Show a short preview and keep my original intact."

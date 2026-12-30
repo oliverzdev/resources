@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orbit Ring"
+  short_description: "Wrap moving text around a face"
+  default_prompt: "Use $orbit-ring on the selected clip. Wrap moving text around a face. Show a short preview and keep my original intact."

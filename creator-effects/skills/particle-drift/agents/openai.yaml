@@ -1,0 +1,4 @@
+interface:
+  display_name: "Particle Drift"
+  short_description: "Dissolve a person into particles"
+  default_prompt: "Use $particle-drift on the selected clip. Dissolve a person into particles. Show a short preview and keep my original intact."

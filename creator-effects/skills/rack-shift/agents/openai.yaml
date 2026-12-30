@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rack Shift"
+  short_description: "Shift focus from a headline to a face"
+  default_prompt: "Use $rack-shift on the selected clip. Shift focus from a headline to a face. Show a short preview and keep my original intact."

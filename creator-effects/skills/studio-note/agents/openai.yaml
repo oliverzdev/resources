@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Note"
+  short_description: "Make an engraved milestone ticket"
+  default_prompt: "Use $studio-note on the selected clip. Make an engraved milestone ticket. Show a short preview and keep my original intact."

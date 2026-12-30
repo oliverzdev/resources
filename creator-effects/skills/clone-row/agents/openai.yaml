@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clone Row"
+  short_description: "Clone a speaker into a row of five"
+  default_prompt: "Use $clone-row on the selected clip. Clone a speaker into a row of five. Show a short preview and keep my original intact."

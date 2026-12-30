@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comic Hit"
+  short_description: "Freeze a punchline in a comic book panel"
+  default_prompt: "Use $comic-hit on the selected clip. Freeze a punchline in a comic book panel. Show a short preview and keep my original intact."

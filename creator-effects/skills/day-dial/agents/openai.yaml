@@ -1,0 +1,4 @@
+interface:
+  display_name: "Day Dial"
+  short_description: "Animate a clock behind a speaker"
+  default_prompt: "Use $day-dial on the selected clip. Animate a clock behind a speaker. Show a short preview and keep my original intact."
