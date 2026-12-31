@@ -1,0 +1,7 @@
+{
+  "url": "https://example.org/captions",
+  "query": "caption",
+  "status": 200,
+  "xRobotsTag": null,
+  "html": "<html><head><title>Home</title><link rel='canonical' href='/'></head><body><h1>Caption a clip</h1><p>Turn a timed transcript into captions.</p></body></html>"
+}

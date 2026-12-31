@@ -69,3 +69,9 @@ Build a four-day checklist around a product demo. Separate readiness from permis
 [Download the Skill](downloads/competitor-notes.zip) · [Review the example offers and source](skills/competitor-notes/)
 
 Normalize recurring subscription costs for a defined workload. Missing extras stay unknown and different currencies remain separate. Run `python3 scripts/run.py sample.json -o comparison.json` inside competitor-notes with Python 3.9+. Verify the archive with `python3 tests/competitor-notes.py` from the repository root.
+
+## SEO Review
+
+[Download the Skill](downloads/seo-review.zip) · [Inspect the fictional page example and code](skills/seo-review/)
+
+Inspect supplied HTML, heading text, canonical links and optional response evidence offline. The tool does not contact websites or verify search indexing. Unzip and run `python3 scripts/run.py sample.json -o report.json` inside seo-review with Python 3.9+. Check the archive with `python3 tests/seo-review.py` from this repository root.
