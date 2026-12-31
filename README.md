@@ -135,3 +135,9 @@ Build editable text posters from approved copy in square, landscape and portrait
 [Download the Skill](downloads/growth-brief.zip) · [Inspect the fictional page data](skills/growth-brief/)
 
 Compare search totals for one landing page with separate task feedback and completion counts. Run `python3 scripts/run.py sample.json -o brief.json` in growth-brief with Python 3.9+. Verify with `python3 tests/growth-brief.py` from this repository root.
+
+## Landing Review
+
+[Download the Skill](downloads/landing-review.zip) · [See the visitor path example](skills/landing-review/)
+
+Review manually recorded paths from a landing page promise to a completed task. Keep untested steps separate from observed failures. Run `python3 scripts/run.py sample.json -o review.json` in landing-review with Python 3.9+. Verify the archive with `python3 tests/landing-review.py` from the repository root.

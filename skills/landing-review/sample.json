@@ -1,0 +1,9 @@
+{
+  "promise": "Make subtitles from a transcript",
+  "goal": "try",
+  "event": "An SRT opens in a player",
+  "paths": [
+    {"label":"Contact sales","goal":"contact","steps":[["Open form","pass"]],"outcome":"unknown"},
+    {"label":"Try sample captions","goal":"try","steps":[["Download example","pass"],["Run sample","pass"]],"outcome":"pass"}
+  ]
+}
