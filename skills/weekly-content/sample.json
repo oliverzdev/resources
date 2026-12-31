@@ -1,0 +1,10 @@
+{
+  "blocks": [["Monday 09:00", 60], ["Friday 14:00", 30]],
+  "tasks": [
+    ["Outline", 15, []],
+    ["Record", 30, ["Outline"]],
+    ["Check audio", 15, ["Record"]],
+    ["Cut a Short", 20, ["Check audio"]],
+    ["Review captions", 10, ["Cut a Short"]]
+  ]
+}

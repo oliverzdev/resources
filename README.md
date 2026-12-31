@@ -39,3 +39,9 @@ Compare two complete weeks of new leads and seven-day call bookings. Use the sam
 [Download the Skill](downloads/feedback-themes.zip) · [View the sample CSV and code](skills/feedback-themes/)
 
 Count unique reporters separately from mentions in an anonymized, tagged feedback export. You or an assistant supply the tags. Unzip and run `python3 scripts/run.py sample.csv -o summary.json` in the feedback-themes folder with Python 3.9+. The sample has four messages from three people. Run `python3 tests/feedback-themes.py` from the repository root to check duplicate rows and inconsistent IDs.
+
+## Weekly Content
+
+[Download the Skill](downloads/weekly-content.zip) · [View the sample schedule and source](skills/weekly-content/)
+
+Fit production tasks into available blocks and see why tasks were deferred. Unzip and run `python3 scripts/run.py sample.json -o plan.json` in weekly-content with Python 3.9+. No calendar access is needed. Run `python3 tests/weekly-content.py` from the repository root to check the ZIP, time limits and dependencies.
