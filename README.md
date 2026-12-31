@@ -147,3 +147,9 @@ Review manually recorded paths from a landing page promise to a completed task. 
 [Download the Skill](downloads/brand-position.zip) · [Inspect the fictional evidence example](skills/brand-position/)
 
 Compare two homepage wording options using supplied, owner-reviewed claim references. Missing or unreviewed evidence holds claims out of the drafts. Run `python3 scripts/run.py sample.json -o options.json` from brand-position with Python 3.9+. Verify with `python3 tests/brand-position.py` from this repository root.
+
+## Hook Lab
+
+[Download the Skill](downloads/hook-lab.zip) · [Compare the sample openings](skills/hook-lab/)
+
+Try three opening patterns with the same demonstrated result. Use your own speaking pace to spot lines that need trimming. Run `python3 scripts/run.py sample.json -o openings.json` inside hook-lab with Python 3.9+. Run `python3 tests/hook-lab.py` from the repository root to verify.

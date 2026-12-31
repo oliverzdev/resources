@@ -1,0 +1,11 @@
+{
+  "problem": "The cut clipped the last word",
+  "action": "Leave a longer pause",
+  "result": "The last word is clear",
+  "before": "Play the clipped ending",
+  "after": "Play the repaired ending",
+  "wpm": 150,
+  "budget": 3,
+  "proof": 8,
+  "duration": 20
+}
