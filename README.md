@@ -27,3 +27,9 @@ Run `python3 tests/caption-cues.py` with FFmpeg on PATH to verify the ZIP, inval
 Check six requirements in a redacted video brief and prepare clarification questions. You or your assistant must select the source excerpts. The offline checker tests whether the supplied wording occurs in the brief. Review the full context yourself before replying. It never sends mail.
 
 Unzip and run `python3 scripts/run.py sample.json` from the client-inquiry folder with Python 3.9+. The sample asks about delivery and footage permission. Run `python3 tests/client-inquiry.py` from the repository root to exercise missing fields, revisions, unmatched quotes and output protection.
+
+## Weekly Report
+
+[Download the Skill](downloads/weekly-report.zip) · [View the sample CSV and code](skills/weekly-report/)
+
+Compare two complete weeks of new leads and seven-day call bookings. Use the same time zone and counting method for both weeks. Only daily totals are needed. Unzip and run `python3 scripts/run.py sample.csv --through 2026-11-21 --zone UTC -o example.md` inside weekly-report with Python 3.9+. The fictional example shows more bookings with an unchanged rate. Run `python3 tests/weekly-report.py` from the repository root to check the archive and calculations.
