@@ -1,0 +1,8 @@
+{
+  "task": "Export ten client clips a month",
+  "offers": [
+    {"name":"A","currency":"USD","months":12,"base":"108","extras":"0","source":"Fictional rate card A","captured":"2026-12-01"},
+    {"name":"B","currency":"USD","months":1,"base":"6","extras":null,"source":"Fictional rate card B","captured":"2026-12-02"},
+    {"name":"C","currency":"USD","months":3,"base":"18","extras":"6","source":"Fictional rate card C","captured":"2026-12-02"}
+  ]
+}

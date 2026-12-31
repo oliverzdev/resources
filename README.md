@@ -63,3 +63,9 @@ Compare the fraction of eligible starts that reached a checkpoint in two videos.
 [Download the Skill](downloads/launch-plan.zip) · [Review the sample and source](skills/launch-plan/)
 
 Build a four-day checklist around a product demo. Separate readiness from permission and hold when both options are blocked. The script reads your flags and never releases anything. Run `python3 scripts/run.py sample.json -o plan.json` from launch-plan with Python 3.9+. Run `python3 tests/launch-plan.py` from this repository root to test the package.
+
+## Competitor Notes
+
+[Download the Skill](downloads/competitor-notes.zip) · [Review the example offers and source](skills/competitor-notes/)
+
+Normalize recurring subscription costs for a defined workload. Missing extras stay unknown and different currencies remain separate. Run `python3 scripts/run.py sample.json -o comparison.json` inside competitor-notes with Python 3.9+. Verify the archive with `python3 tests/competitor-notes.py` from the repository root.
