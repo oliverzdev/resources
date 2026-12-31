@@ -93,3 +93,9 @@ Map short quotes to lines in supplied excerpts and separate evidence gaps from t
 [Download the Skill](downloads/title-thumbnail.zip) · [Review the candidate pairs and code](skills/title-thumbnail/)
 
 Check supplied overlays for repetition and open a local thumbnail comparison in your browser. Run `python3 scripts/run.py sample.json --preview pairs.html` from title-thumbnail using Python 3.9+. Choose your own image in the preview and adjust text position per card. The script does not generate images. Run `python3 tests/title-thumbnail.py` from the repository root for archive checks.
+
+## Shorts Select
+
+[Download the Skill](downloads/shorts-select.zip) · [Inspect the transcript format](skills/shorts-select/)
+
+Find tagged question and answer ranges without dropping following qualifiers. Run `python3 scripts/run.py sample.json -o cuts.json` inside shorts-select using Python 3.9+. Optionally render a portrait MP4 preview with FFmpeg and ffprobe. Run `python3 tests/shorts-select.py` from the repository root with those tools on PATH to exercise both framing modes.

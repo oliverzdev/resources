@@ -1,0 +1,10 @@
+{
+  "maxSeconds": 30,
+  "segments": [
+    [0, 8, "break", "Introduction"],
+    [8, 14, "question", "Why did the export fail?"],
+    [14, 24, "answer", "A missing font stopped this export."],
+    [24, 29, "qualifier", "Check your own log before replacing fonts."],
+    [29, 36, "break", "Closing credits"]
+  ]
+}
