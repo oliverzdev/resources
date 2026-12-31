@@ -45,3 +45,9 @@ Count unique reporters separately from mentions in an anonymized, tagged feedbac
 [Download the Skill](downloads/weekly-content.zip) · [View the sample schedule and source](skills/weekly-content/)
 
 Fit production tasks into available blocks and see why tasks were deferred. Unzip and run `python3 scripts/run.py sample.json -o plan.json` in weekly-content with Python 3.9+. No calendar access is needed. Run `python3 tests/weekly-content.py` from the repository root to check the ZIP, time limits and dependencies.
+
+## Meeting Actions
+
+[Download the Skill](downloads/meeting-actions.zip) · [View the sample notes and code](skills/meeting-actions/)
+
+Turn redacted English statements into candidate follow-ups for named attendees. Put suggestions and uncertain lines aside for review. Unzip and run `python3 scripts/run.py sample.json -o actions.json` in meeting-actions with Python 3.9+. Run `python3 tests/meeting-actions.py` from the repository root to verify the package.
