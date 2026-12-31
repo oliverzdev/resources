@@ -1,0 +1,8 @@
+{
+  "article": "Duplicate your timeline before trimming silence. Keep the original recording. Quiet speech can trigger a cut.",
+  "point": "Duplicate your timeline before trimming silence.",
+  "caveat": "Quiet speech can trigger a cut.",
+  "opening": "Hear the missing word?",
+  "shots": [["Play the clipped ending",3],["Duplicate the timeline",5],["Replay the original line",5]],
+  "wpm": 135
+}

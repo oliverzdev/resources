@@ -153,3 +153,9 @@ Compare two homepage wording options using supplied, owner-reviewed claim refere
 [Download the Skill](downloads/hook-lab.zip) · [Compare the sample openings](skills/hook-lab/)
 
 Try three opening patterns with the same demonstrated result. Use your own speaking pace to spot lines that need trimming. Run `python3 scripts/run.py sample.json -o openings.json` inside hook-lab with Python 3.9+. Run `python3 tests/hook-lab.py` from the repository root to verify.
+
+## Social Remix
+
+[Download the Skill](downloads/social-remix.zip) · [Inspect the original excerpt and shot list](skills/social-remix/)
+
+Pair a supplied takeaway and caveat with three timed visuals. Use Python 3.9+ inside social-remix and run `python3 scripts/run.py sample.json --text drafts.txt`. Check the archive with `python3 tests/social-remix.py` from the repository root.
