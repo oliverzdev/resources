@@ -1,0 +1,10 @@
+{
+  "brief": "Please turn one recorded interview into three vertical clips with English captions.",
+  "quotes": {
+    "source": "one recorded interview",
+    "quantity": "three",
+    "format": "vertical",
+    "language": "English captions"
+  },
+  "review": []
+}

@@ -19,3 +19,11 @@ To verify the ZIP against this repository and test the media workflow, run `pyth
 Convert a timed transcript into UTF-8 SRT subtitles offline. Bring your own timestamps. This does not transcribe audio. Unzip, open the caption-cues folder and run `python3 scripts/run.py sample.json -o example.srt` with Python 3.9 or later. Check reading-speed warnings and play the subtitles with the final cut.
 
 Run `python3 tests/caption-cues.py` with FFmpeg on PATH to verify the ZIP, invalid-input handling and MP4 subtitle round trip.
+
+## Client Inquiry
+
+[Download the Skill](downloads/client-inquiry.zip) · [Read the instructions and source](skills/client-inquiry/)
+
+Check six requirements in a redacted video brief and prepare clarification questions. You or your assistant must select the source excerpts. The offline checker tests whether the supplied wording occurs in the brief. Review the full context yourself before replying. It never sends mail.
+
+Unzip and run `python3 scripts/run.py sample.json` from the client-inquiry folder with Python 3.9+. The sample asks about delivery and footage permission. Run `python3 tests/client-inquiry.py` from the repository root to exercise missing fields, revisions, unmatched quotes and output protection.
