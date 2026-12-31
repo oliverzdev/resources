@@ -51,3 +51,9 @@ Fit production tasks into available blocks and see why tasks were deferred. Unzi
 [Download the Skill](downloads/meeting-actions.zip) · [View the sample notes and code](skills/meeting-actions/)
 
 Turn redacted English statements into candidate follow-ups for named attendees. Put suggestions and uncertain lines aside for review. Unzip and run `python3 scripts/run.py sample.json -o actions.json` in meeting-actions with Python 3.9+. Run `python3 tests/meeting-actions.py` from the repository root to verify the package.
+
+## Channel Review
+
+[Download the Skill](downloads/channel-review.zip) · [View the matched video example](skills/channel-review/)
+
+Compare the fraction of eligible starts that reached a checkpoint in two videos. Provide counts with matching format, audience, checkpoint and observation window. This is not a YouTube export importer. Run `python3 scripts/run.py sample.json -o comparison.json` from the extracted folder using Python 3.9+. Verify with `python3 tests/channel-review.py` from the repository root.
