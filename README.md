@@ -99,3 +99,9 @@ Check supplied overlays for repetition and open a local thumbnail comparison in 
 [Download the Skill](downloads/shorts-select.zip) · [Inspect the transcript format](skills/shorts-select/)
 
 Find tagged question and answer ranges without dropping following qualifiers. Run `python3 scripts/run.py sample.json -o cuts.json` inside shorts-select using Python 3.9+. Optionally render a portrait MP4 preview with FFmpeg and ffprobe. Run `python3 tests/shorts-select.py` from the repository root with those tools on PATH to exercise both framing modes.
+
+## B-roll Match
+
+[Download the Skill](downloads/b-roll-match.zip) · [See the labeled example](skills/b-roll-match/)
+
+Match cleared footage to narration windows and get a shot list for unmatched moments. Run `python3 scripts/run.py sample.json -o plan.json` inside b-roll-match with Python 3.9+. The tool produces edit decisions, not a rendered video. Verify the archive with `python3 tests/b-roll-match.py` from this repository root.
