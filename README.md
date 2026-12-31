@@ -171,3 +171,9 @@ Structure a creator demo as spoken lines and screen directions. Run `python3 scr
 [Download the Skill](downloads/report-voice.zip) · [Inspect the example counts](skills/report-voice/)
 
 Build a local chart deck and timed speaker notes. Run `python3 scripts/run.py sample.json --preview slides.html` from report-voice with Python 3.9+. Local English voice availability varies by browser. On macOS, use `--narrate audio` instead to export AIFF files. Verify the calculations and HTML with `python3 tests/report-voice.py` from this repository root.
+
+## Layered Title
+
+[Download the Skill](downloads/layered-title.zip) · [Check the timing and rendering instructions](skills/layered-title/)
+
+Plan a title behind a subject with Python 3.9+ using `python3 scripts/run.py sample.json -o layers.json` in layered-title. Rendering requires a matching white-on-black foreground matte, an MP4, a local font, FFmpeg and ffprobe. For the archive and pixel checks, set TEST_FONT to an available bold TTF and run `python3 tests/layered-title.py` from the repository root.
