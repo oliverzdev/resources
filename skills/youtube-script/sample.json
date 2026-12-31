@@ -1,0 +1,13 @@
+{
+  "audience": "Freelance editors",
+  "question": "Is this brief ready for a quote?",
+  "notes": {
+    "A": "The client wants three edits. The due date is missing.",
+    "B": "The first pass missed permissions. The revised draft asks about usage."
+  },
+  "demo": ["A", "due date is missing", "We still need a deadline.", "Point to the empty date field."],
+  "failure": ["B", "missed permissions", "The first pass missed another issue.", "Highlight the missing rights check."],
+  "repair": ["B", "asks about usage", "Ask where the client will use the clips.", "Show the revised draft."],
+  "exercise": "Find both gaps in a sample brief.",
+  "wpm": 140
+}

@@ -159,3 +159,9 @@ Try three opening patterns with the same demonstrated result. Use your own speak
 [Download the Skill](downloads/social-remix.zip) · [Inspect the original excerpt and shot list](skills/social-remix/)
 
 Pair a supplied takeaway and caveat with three timed visuals. Use Python 3.9+ inside social-remix and run `python3 scripts/run.py sample.json --text drafts.txt`. Check the archive with `python3 tests/social-remix.py` from the repository root.
+
+## YouTube Script
+
+[Download the Skill](downloads/youtube-script.zip) · [Review the sample notes](skills/youtube-script/)
+
+Structure a creator demo as spoken lines and screen directions. Run `python3 scripts/run.py sample.json --text script.txt` from youtube-script with Python 3.9+. Verify the archive with `python3 tests/youtube-script.py` from the repository root.
