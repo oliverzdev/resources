@@ -87,3 +87,9 @@ Combine approved support snippets, keeping sources and open questions separate f
 [Download the Skill](downloads/evidence-notes.zip) · [See the research example](skills/evidence-notes/)
 
 Map short quotes to lines in supplied excerpts and separate evidence gaps from traceable passages. No fetching or automatic fact-checking. Run `python3 scripts/run.py sample.json -o ledger.json` from evidence-notes with Python 3.9+. Run `python3 tests/evidence-notes.py` from this repository root to verify the download.
+
+## Title and Thumbnail
+
+[Download the Skill](downloads/title-thumbnail.zip) · [Review the candidate pairs and code](skills/title-thumbnail/)
+
+Check supplied overlays for repetition and open a local thumbnail comparison in your browser. Run `python3 scripts/run.py sample.json --preview pairs.html` from title-thumbnail using Python 3.9+. Choose your own image in the preview and adjust text position per card. The script does not generate images. Run `python3 tests/title-thumbnail.py` from the repository root for archive checks.
