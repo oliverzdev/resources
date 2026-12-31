@@ -33,3 +33,9 @@ Unzip and run `python3 scripts/run.py sample.json` from the client-inquiry folde
 [Download the Skill](downloads/weekly-report.zip) · [View the sample CSV and code](skills/weekly-report/)
 
 Compare two complete weeks of new leads and seven-day call bookings. Use the same time zone and counting method for both weeks. Only daily totals are needed. Unzip and run `python3 scripts/run.py sample.csv --through 2026-11-21 --zone UTC -o example.md` inside weekly-report with Python 3.9+. The fictional example shows more bookings with an unchanged rate. Run `python3 tests/weekly-report.py` from the repository root to check the archive and calculations.
+
+## Feedback Themes
+
+[Download the Skill](downloads/feedback-themes.zip) · [View the sample CSV and code](skills/feedback-themes/)
+
+Count unique reporters separately from mentions in an anonymized, tagged feedback export. You or an assistant supply the tags. Unzip and run `python3 scripts/run.py sample.csv -o summary.json` in the feedback-themes folder with Python 3.9+. The sample has four messages from three people. Run `python3 tests/feedback-themes.py` from the repository root to check duplicate rows and inconsistent IDs.
