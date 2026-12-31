@@ -1,0 +1,8 @@
+{
+  "seconds": 6,
+  "assets": ["inbox.png","date.png"],
+  "shots": [
+    ["Open the inbox.", "inbox.png", 3],
+    ["Flag the missing date.", "date.png", 3]
+  ]
+}

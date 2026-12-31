@@ -105,3 +105,9 @@ Find tagged question and answer ranges without dropping following qualifiers. Ru
 [Download the Skill](downloads/b-roll-match.zip) · [See the labeled example](skills/b-roll-match/)
 
 Match cleared footage to narration windows and get a shot list for unmatched moments. Run `python3 scripts/run.py sample.json -o plan.json` inside b-roll-match with Python 3.9+. The tool produces edit decisions, not a rendered video. Verify the archive with `python3 tests/b-roll-match.py` from this repository root.
+
+## Script Scenes
+
+[Download the Skill](downloads/script-scenes.zip) · [Inspect the sample timeline](skills/script-scenes/)
+
+Map timed lines to still images and check the total frame count. Run `python3 scripts/run.py sample.json -o shots.json` inside script-scenes with Python 3.9+. Bring your own images and optional WAV for MP4 output. With FFmpeg and ffprobe on PATH, run `python3 tests/script-scenes.py` from this repository root to verify the edit frame and soundtrack.
