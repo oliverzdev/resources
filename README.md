@@ -141,3 +141,9 @@ Compare search totals for one landing page with separate task feedback and compl
 [Download the Skill](downloads/landing-review.zip) · [See the visitor path example](skills/landing-review/)
 
 Review manually recorded paths from a landing page promise to a completed task. Keep untested steps separate from observed failures. Run `python3 scripts/run.py sample.json -o review.json` in landing-review with Python 3.9+. Verify the archive with `python3 tests/landing-review.py` from the repository root.
+
+## Brand Position
+
+[Download the Skill](downloads/brand-position.zip) · [Inspect the fictional evidence example](skills/brand-position/)
+
+Compare two homepage wording options using supplied, owner-reviewed claim references. Missing or unreviewed evidence holds claims out of the drafts. Run `python3 scripts/run.py sample.json -o options.json` from brand-position with Python 3.9+. Verify with `python3 tests/brand-position.py` from this repository root.

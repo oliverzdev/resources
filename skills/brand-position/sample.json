@@ -1,0 +1,13 @@
+{
+  "audience": "Solo founders",
+  "task": "turn rough notes into a script",
+  "action": "Draft your next demo",
+  "artifact": "annotated script",
+  "claims": [
+    ["See the source note beside every line.", "demo"],
+    ["Save three hours a week.", "timing"]
+  ],
+  "evidence": {
+    "demo": {"label":"Fictional walkthrough","observation":"Every line in the sample has a note ID.","reviewed":true}
+  }
+}
