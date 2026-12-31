@@ -117,3 +117,9 @@ Map timed lines to still images and check the total frame count. Run `python3 sc
 [Download the Skill](downloads/three-callouts.zip) · [Inspect the three timing ranges](skills/three-callouts/)
 
 Use Python 3.9+ to export three timed labels with `python3 scripts/run.py sample.json --ass titles.ass`. Replace the output option with `--preview review.html` to check approximate placement over a local portrait clip. Run `python3 tests/three-callouts.py` with FFmpeg on PATH to check the ZIP and subtitle timing.
+
+## Cutout Story
+
+[Download the Skill](downloads/cutout-story.zip) · [See the paper ticket example](skills/cutout-story/)
+
+Animate a first-in-first-out queue with two to six tickets. Run `python3 scripts/run.py sample.json --preview queue.html` inside cutout-story with Python 3.9+. Open the HTML file locally and scrub through the three beats. Run `python3 tests/cutout-story.py` from this repository root to check the archive.

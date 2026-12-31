@@ -1,0 +1,6 @@
+{
+  "title": "First in, first out",
+  "tickets": ["01", "02", "03"],
+  "seconds": 9,
+  "beats": ["Three tickets line up.", "The first ticket leaves.", "The others move up in order."]
+}
