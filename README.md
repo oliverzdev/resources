@@ -11,3 +11,11 @@ Find long quiet gaps in a talking-head MP4 and review a cut list before making a
 Unzip, open the silence-cuts folder and run `python3 scripts/run.py` with Python 3.9 or later. The sample keeps the short pause and removes 4.15–5.05 seconds. For a local MP4 with audio, install FFmpeg and ffprobe, then run `python3 scripts/media.py input.mp4`. Add `--preview edit.mp4` to create a new file. No account is required.
 
 To verify the ZIP against this repository and test the media workflow, run `python3 tests/silence-cuts.py` from the repository root.
+
+## Caption Cues
+
+[Download the Skill](downloads/caption-cues.zip) · [Read the instructions and source](skills/caption-cues/)
+
+Convert a timed transcript into UTF-8 SRT subtitles offline. Bring your own timestamps. This does not transcribe audio. Unzip, open the caption-cues folder and run `python3 scripts/run.py sample.json -o example.srt` with Python 3.9 or later. Check reading-speed warnings and play the subtitles with the final cut.
+
+Run `python3 tests/caption-cues.py` with FFmpeg on PATH to verify the ZIP, invalid-input handling and MP4 subtitle round trip.
