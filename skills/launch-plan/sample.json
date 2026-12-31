@@ -1,0 +1,7 @@
+{
+  "launch": "2027-01-01",
+  "owner": "Jo",
+  "approver": "Rae",
+  "primary": {"name": "Client video", "ready": true, "approved": false},
+  "backup": {"name": "Sample demo", "ready": true, "approved": true}
+}

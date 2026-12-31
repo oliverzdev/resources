@@ -57,3 +57,9 @@ Turn redacted English statements into candidate follow-ups for named attendees. 
 [Download the Skill](downloads/channel-review.zip) · [View the matched video example](skills/channel-review/)
 
 Compare the fraction of eligible starts that reached a checkpoint in two videos. Provide counts with matching format, audience, checkpoint and observation window. This is not a YouTube export importer. Run `python3 scripts/run.py sample.json -o comparison.json` from the extracted folder using Python 3.9+. Verify with `python3 tests/channel-review.py` from the repository root.
+
+## Launch Plan
+
+[Download the Skill](downloads/launch-plan.zip) · [Review the sample and source](skills/launch-plan/)
+
+Build a four-day checklist around a product demo. Separate readiness from permission and hold when both options are blocked. The script reads your flags and never releases anything. Run `python3 scripts/run.py sample.json -o plan.json` from launch-plan with Python 3.9+. Run `python3 tests/launch-plan.py` from this repository root to test the package.
