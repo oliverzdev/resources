@@ -1,0 +1,9 @@
+{
+  "before": ["2026-11-02", "2026-11-08"],
+  "after": ["2026-11-09", "2026-11-15"],
+  "wpm": 140,
+  "metrics": [
+    ["Trial starts",40,50,"Demo sign-up log","Paid conversions are unknown."],
+    ["Calls booked",0,3,"Demo calendar","Only first bookings are counted."]
+  ]
+}

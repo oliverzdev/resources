@@ -165,3 +165,9 @@ Pair a supplied takeaway and caveat with three timed visuals. Use Python 3.9+ in
 [Download the Skill](downloads/youtube-script.zip) · [Review the sample notes](skills/youtube-script/)
 
 Structure a creator demo as spoken lines and screen directions. Run `python3 scripts/run.py sample.json --text script.txt` from youtube-script with Python 3.9+. Verify the archive with `python3 tests/youtube-script.py` from the repository root.
+
+## Report Voice
+
+[Download the Skill](downloads/report-voice.zip) · [Inspect the example counts](skills/report-voice/)
+
+Build a local chart deck and timed speaker notes. Run `python3 scripts/run.py sample.json --preview slides.html` from report-voice with Python 3.9+. Local English voice availability varies by browser. On macOS, use `--narrate audio` instead to export AIFF files. Verify the calculations and HTML with `python3 tests/report-voice.py` from this repository root.
