@@ -1,0 +1,7 @@
+{
+  "topics": ["mac", "refund"],
+  "approved": {
+    "mac": {"text":"Yes, the editor runs on Mac.", "source":"Demo product FAQ"}
+  },
+  "clarify": {"refund":"Which order reference should we check?"}
+}

@@ -75,3 +75,9 @@ Normalize recurring subscription costs for a defined workload. Missing extras st
 [Download the Skill](downloads/seo-review.zip) · [Inspect the fictional page example and code](skills/seo-review/)
 
 Inspect supplied HTML, heading text, canonical links and optional response evidence offline. The tool does not contact websites or verify search indexing. Unzip and run `python3 scripts/run.py sample.json -o report.json` inside seo-review with Python 3.9+. Check the archive with `python3 tests/seo-review.py` from this repository root.
+
+## Reply Draft
+
+[Download the Skill](downloads/reply-draft.zip) · [Read the sample and instructions](skills/reply-draft/)
+
+Combine approved support snippets, keeping sources and open questions separate from the draft. The script has no email access. With Python 3.9+ run `python3 scripts/run.py sample.json -o review.json` inside reply-draft. Verify the ZIP with `python3 tests/reply-draft.py` from the repository root.
