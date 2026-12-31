@@ -1,0 +1,8 @@
+{
+  "brand": "Paper Lane",
+  "sizes": ["square","portrait","landscape"],
+  "copy": {
+    "en": {"lines":["Cut the wait.","Keep the story."],"action":"Try the demo"},
+    "es": {"lines":["Menos espera.","Más historia."],"action":"Prueba la demo"}
+  }
+}

@@ -123,3 +123,9 @@ Use Python 3.9+ to export three timed labels with `python3 scripts/run.py sample
 [Download the Skill](downloads/cutout-story.zip) · [See the paper ticket example](skills/cutout-story/)
 
 Animate a first-in-first-out queue with two to six tickets. Run `python3 scripts/run.py sample.json --preview queue.html` inside cutout-story with Python 3.9+. Open the HTML file locally and scrub through the three beats. Run `python3 tests/cutout-story.py` from this repository root to check the archive.
+
+## Poster Variants
+
+[Download the Skill](downloads/poster-variants.zip) · [Review the bilingual example](skills/poster-variants/)
+
+Build editable text posters from approved copy in square, landscape and portrait sizes. Use Python 3.9+ and run `python3 scripts/run.py sample.json --export posters` inside poster-variants. Run `python3 tests/poster-variants.py` from this repository root to check the archive and SVG content.
