@@ -129,3 +129,9 @@ Animate a first-in-first-out queue with two to six tickets. Run `python3 scripts
 [Download the Skill](downloads/poster-variants.zip) · [Review the bilingual example](skills/poster-variants/)
 
 Build editable text posters from approved copy in square, landscape and portrait sizes. Use Python 3.9+ and run `python3 scripts/run.py sample.json --export posters` inside poster-variants. Run `python3 tests/poster-variants.py` from this repository root to check the archive and SVG content.
+
+## Growth Brief
+
+[Download the Skill](downloads/growth-brief.zip) · [Inspect the fictional page data](skills/growth-brief/)
+
+Compare search totals for one landing page with separate task feedback and completion counts. Run `python3 scripts/run.py sample.json -o brief.json` in growth-brief with Python 3.9+. Verify with `python3 tests/growth-brief.py` from this repository root.

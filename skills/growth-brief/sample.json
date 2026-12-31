@@ -1,0 +1,15 @@
+{
+  "page": "/captions",
+  "filter": "Web, all devices, UTC",
+  "start": "2026-12-01",
+  "end": "2026-12-02",
+  "rows": [
+    ["2026-12-01","/captions",20,2],
+    ["2026-12-02","/captions",100,4],
+    ["2026-12-02","/other",500,60]
+  ],
+  "blockers": ["sample hard to find","sample hard to find","format unclear"],
+  "change": "Move the sample next to the opening example",
+  "event": "Completed subtitle exports",
+  "completions": null
+}
