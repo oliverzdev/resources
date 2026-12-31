@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"id":"demo-notes","date":"2026-10-05","kind":"document","text":"Editor update\nBatch export is available."},
+    {"id":"demo-comment","date":"2026-10-06","kind":"anecdote","text":"My exports are twice as fast."}
+  ],
+  "claims": [
+    {"claim":"The update lists batch export.","source":"demo-notes","quote":"Batch export is available."},
+    {"claim":"One user reported a speedup.","source":"demo-comment","quote":"twice as fast","challenge":"No project size or elapsed time given."}
+  ]
+}

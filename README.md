@@ -81,3 +81,9 @@ Inspect supplied HTML, heading text, canonical links and optional response evide
 [Download the Skill](downloads/reply-draft.zip) · [Read the sample and instructions](skills/reply-draft/)
 
 Combine approved support snippets, keeping sources and open questions separate from the draft. The script has no email access. With Python 3.9+ run `python3 scripts/run.py sample.json -o review.json` inside reply-draft. Verify the ZIP with `python3 tests/reply-draft.py` from the repository root.
+
+## Evidence Notes
+
+[Download the Skill](downloads/evidence-notes.zip) · [See the research example](skills/evidence-notes/)
+
+Map short quotes to lines in supplied excerpts and separate evidence gaps from traceable passages. No fetching or automatic fact-checking. Run `python3 scripts/run.py sample.json -o ledger.json` from evidence-notes with Python 3.9+. Run `python3 tests/evidence-notes.py` from this repository root to verify the download.
