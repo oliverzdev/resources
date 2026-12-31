@@ -111,3 +111,9 @@ Match cleared footage to narration windows and get a shot list for unmatched mom
 [Download the Skill](downloads/script-scenes.zip) · [Inspect the sample timeline](skills/script-scenes/)
 
 Map timed lines to still images and check the total frame count. Run `python3 scripts/run.py sample.json -o shots.json` inside script-scenes with Python 3.9+. Bring your own images and optional WAV for MP4 output. With FFmpeg and ffprobe on PATH, run `python3 tests/script-scenes.py` from this repository root to verify the edit frame and soundtrack.
+
+## Three Callouts
+
+[Download the Skill](downloads/three-callouts.zip) · [Inspect the three timing ranges](skills/three-callouts/)
+
+Use Python 3.9+ to export three timed labels with `python3 scripts/run.py sample.json --ass titles.ass`. Replace the output option with `--preview review.html` to check approximate placement over a local portrait clip. Run `python3 tests/three-callouts.py` with FFmpeg on PATH to check the ZIP and subtitle timing.
